@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Forge & Thread - Industrial workwear and raw fashion">
+    <title>FORGE & THREAD | Industrial Workwear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800;900&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Metal Stamp Intro -->
+    <div class="stamp-intro" id="stampIntro">
+        <div class="stamp-text">FORGE & THREAD</div>
+        <div class="stamp-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⚙</span> FORGE & THREAD
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Workwear</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4253194/4253194-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag">EST. MMXII</div>
+            <h1 class="hero-title">
+                <span class="title-stamp">FORGE</span>
+                <span class="title-amp">&</span>
+                <span class="title-stamp">THREAD</span>
+            </h1>
+            <p class="hero-tagline">RAW MATERIALS. HARD WORK. BUILT TO LAST.</p>
+            <a href="#products" class="hero-btn">
+                <span class="btn-text">SHOP WORKWEAR</span>
+                <span class="btn-rivet"></span>
+            </a>
+        </div>
+        <div class="hero-rivets">
+            <span class="rivet rivet-tl"></span>
+            <span class="rivet rivet-tr"></span>
+            <span class="rivet rivet-bl"></span>
+            <span class="rivet rivet-br"></span>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-header">
+            <div class="section-line"></div>
+            <h2 class="section-title">WORKWEAR COLLECTION</h2>
+            <p class="section-subtitle">Engineered for the grind</p>
+            <div class="section-line"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">NEW</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Heavy Canvas Work Jacket</h3>
+                    <p class="product-price">$185.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#B7410E" data-color="Rust" title="Rust Orange"></span>
+                        <span class="color-swatch" style="background:#71797E" data-color="Steel" title="Steel Gray"></span>
+                        <span class="color-swatch" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#556B2F" data-color="Olive" title="Olive"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">TOUGH</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Steel-Toe Cargo Pants</h3>
+                    <p class="product-price">$145.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#71797E" data-color="Steel" title="Steel Gray"></span>
+                        <span class="color-swatch" style="background:#8B7D6B" data-color="Khaki" title="Khaki"></span>
+                        <span class="color-swatch" style="background:#B7410E" data-color="Rust" title="Rust"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Riveted Denim Shirt</h3>
+                    <p class="product-price">$98.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#71797E" data-color="Steel" title="Steel Gray"></span>
+                        <span class="color-swatch" style="background:#4682B4" data-color="Denim" title="Denim Blue"></span>
+                        <span class="color-swatch" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#EDEDED; border:1px solid #ccc" data-color="Concrete" title="Concrete White"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">BEST</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Foundry Welding Apron</h3>
+                    <p class="product-price">$125.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#8B7D6B" data-color="Tan" title="Tan"></span>
+                        <span class="color-swatch" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#B7410E" data-color="Rust" title="Rust"></span>
+                        <span class="color-swatch" style="background:#556B2F" data-color="Olive" title="Olive"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Mechanic's Coveralls</h3>
+                    <p class="product-price">$210.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#B7410E" data-color="Rust" title="Rust"></span>
+                        <span class="color-swatch" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#71797E" data-color="Steel" title="Steel"></span>
+                        <span class="color-swatch" style="background:#2F4F4F" data-color="Dark Teal" title="Dark Teal"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn active" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="riveted-border"></div>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">DURABLE</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Iron-Knit Beanie</h3>
+                    <p class="product-price">$48.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#71797E" data-color="Steel" title="Steel"></span>
+                        <span class="color-swatch" style="background:#0A0A0A" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#B7410E" data-color="Rust" title="Rust"></span>
+                        <span class="color-swatch" style="background:#EDEDED; border:1px solid #ccc" data-color="Concrete" title="Concrete"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container" data-animate>
+            <div class="gear-icon">⚙</div>
+            <h2>BUILT DIFFERENT</h2>
+            <p>At Forge & Thread, we don't do fast fashion. We do forged fashion. Every piece is built with the same tenacity as the ironworkers, welders, and machinists who inspire us. Raw materials, reinforced stitching, and a no-nonsense approach to style.</p>
+            <p>This isn't fashion for the faint of heart. It's for those who build things with their hands.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>⚙ FORGE & THREAD</h3>
+                <p>Raw Materials. Hard Work. Built to Last.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#">All Workwear</a>
+                <a href="#">Jackets</a>
+                <a href="#">Pants</a>
+                <a href="#">Accessories</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Get forged updates.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="your@email.com">
+                    <button>SIGN UP</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Forge & Thread. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

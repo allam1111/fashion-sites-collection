@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="和 WABI - Japanese Minimalism Fashion. Embrace the beauty of imperfection with our wabi-sabi inspired collection.">
+    <meta name="keywords" content="japanese fashion, minimalism, wabi-sabi, zen clothing, sustainable fashion">
+    <title>和 WABI | Japanese Minimalism Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&family=Noto+Serif:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">和 WABI</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#philosophy">Philosophy</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434242/4434242-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="brush-stroke"></div>
+            <span class="hero-kanji">和</span>
+            <h1 class="hero-title">The Beauty<br>of Simplicity</h1>
+            <p class="hero-subtitle">Wabi-Sabi — Finding beauty in imperfection</p>
+            <a href="#products" class="hero-btn">
+                <span>Discover</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <span class="jp-accent">素材</span>
+            <h2 class="section-title">Curated Collection</h2>
+            <div class="zen-line"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-tag">New</span>
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Linen Kimono Robe</h3>
+                    <p class="product-price">¥ 28,500 <span class="price-usd">($215)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#B0A695" style="background:#B0A695" aria-label="Stone"></button>
+                        <button class="color-swatch" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#F9F6F1" style="background:#F9F6F1; border:1px solid #ddd;" aria-label="Natural"></button>
+                        <button class="color-swatch" data-color="#C75B5B" style="background:#C75B5B" aria-label="Beni"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Sashiko Stitched Jacket</h3>
+                    <p class="product-price">¥ 42,000 <span class="price-usd">($315)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#1a1a4e" style="background:#1a1a4e" aria-label="Indigo"></button>
+                        <button class="color-swatch" data-color="#8B8378" style="background:#8B8378" aria-label="Stone"></button>
+                        <button class="color-swatch" data-color="#F9F6F1" style="background:#F9F6F1; border:1px solid #ddd;" aria-label="Natural"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-tag">人気</span>
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Washi Paper Tote</h3>
+                    <p class="product-price">¥ 15,800 <span class="price-usd">($119)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#C75B5B" style="background:#C75B5B" aria-label="Beni"></button>
+                        <button class="color-swatch" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#8B8378" style="background:#8B8378" aria-label="Stone"></button>
+                        <button class="color-swatch" data-color="#F9F6F1" style="background:#F9F6F1; border:1px solid #ddd;" aria-label="Natural"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Oversized Zen Trousers</h3>
+                    <p class="product-price">¥ 22,000 <span class="price-usd">($165)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#8B8378" style="background:#8B8378" aria-label="Stone"></button>
+                        <button class="color-swatch" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#F9F6F1" style="background:#F9F6F1; border:1px solid #ddd;" aria-label="Natural"></button>
+                        <button class="color-swatch" data-color="#5a5a5a" style="background:#5a5a5a" aria-label="Slate"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Product 5 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Indigo Dyed Haori</h3>
+                    <p class="product-price">¥ 36,500 <span class="price-usd">($275)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#1a1a4e" style="background:#1a1a4e" aria-label="Indigo"></button>
+                        <button class="color-swatch" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#C75B5B" style="background:#C75B5B" aria-label="Beni"></button>
+                        <button class="color-swatch" data-color="#8B8378" style="background:#8B8378" aria-label="Stone"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Product 6 -->
+            <article class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-tag">限定</span>
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Cotton Noragi Shirt</h3>
+                    <p class="product-price">¥ 18,900 <span class="price-usd">($142)</span></p>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="#F9F6F1" style="background:#F9F6F1; border:1px solid #ddd;" aria-label="Natural"></button>
+                        <button class="color-swatch" data-color="#3A3A3A" style="background:#3A3A3A" aria-label="Charcoal"></button>
+                        <button class="color-swatch" data-color="#8B8378" style="background:#8B8378" aria-label="Stone"></button>
+                        <button class="color-swatch" data-color="#C75B5B" style="background:#C75B5B" aria-label="Beni"></button>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-chip" data-size="XS">XS</button>
+                        <button class="size-chip" data-size="S">S</button>
+                        <button class="size-chip active" data-size="M">M</button>
+                        <button class="size-chip" data-size="L">L</button>
+                        <button class="size-chip" data-size="XL">XL</button>
+                        <button class="size-chip" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4 class="footer-logo">和 WABI</h4>
+                <p>Embracing imperfection.<br>Finding beauty in simplicity.<br>Wabi-sabi philosophy in every thread.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#philosophy">Philosophy</a></li>
+                    <li><a href="#">Shipping</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>wabi@fashion.jp</p>
+                <p>+81 3-XXXX-XXXX</p>
+                <p>Kyoto, Japan</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="zen-line"></div>
+            <p>&copy; 2026 和 WABI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

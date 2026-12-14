@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIRENZE — Italian Renaissance Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Proza+Libre:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">FIRENZE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#atelier">Atelier</a></li>
+                <li><a href="#products">Collection</a></li>
+                <li><a href="#about">Heritage</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/5081224/5081224-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="golden-frame-top"></div>
+            <div class="golden-frame-bottom"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-ornament">✦</div>
+            <h1 class="hero-title animate-on-scroll">La Bella <span class="gold-text">Moda</span></h1>
+            <p class="hero-subtitle animate-on-scroll"><em>Where Renaissance artistry meets modern Italian elegance.</em> Timeless silhouettes crafted in the heart of Florence.</p>
+            <a href="#products" class="hero-btn">Scopri la Collezione</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Atelier Section -->
+    <section class="atelier" id="atelier">
+        <div class="container">
+            <div class="ornament-divider">✦ ✦ ✦</div>
+            <h2 class="section-title animate-on-scroll">The <span class="gold-text">Atelier</span></h2>
+            <p class="section-desc animate-on-scroll"><em>Three centuries of Italian craftsmanship, reimagined for the contemporary connoisseur</em></p>
+            <div class="atelier-grid">
+                <div class="atelier-card fresco-reveal animate-on-scroll" style="--delay: 0.1s">
+                    <div class="atelier-img" style="background: linear-gradient(135deg, #8B0000, #DAA520)"></div>
+                    <h3>Medici Collection</h3>
+                    <p>Regal power dressing</p>
+                </div>
+                <div class="atelier-card fresco-reveal animate-on-scroll" style="--delay: 0.25s">
+                    <div class="atelier-img" style="background: linear-gradient(135deg, #DAA520, #D3D3D3)"></div>
+                    <h3>Marble & Gold</h3>
+                    <p>Sculptural evening wear</p>
+                </div>
+                <div class="atelier-card fresco-reveal animate-on-scroll" style="--delay: 0.4s">
+                    <div class="atelier-img" style="background: linear-gradient(135deg, #D3D3D3, #8B0000)"></div>
+                    <h3>Tuscan Sun</h3>
+                    <p>Effortless daywear</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="ornament-divider">✦ ✦ ✦</div>
+            <h2 class="section-title animate-on-scroll">La <span class="gold-text">Collezione</span></h2>
+            <p class="section-desc animate-on-scroll"><em>Each piece, a masterwork of Italian design and passion</em></p>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Nuovo</div>
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Medici Velvet Blazer</h3>
+                        <p class="product-price">€389.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #DAA520" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Crimson"></span>
+                            <span class="color-dot" style="background: #191970" data-color="Navy"></span>
+                            <span class="color-dot" style="background: #2F4F4F" data-color="Forest"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Florentine Silk Dress</h3>
+                        <p class="product-price">€445.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #8B0000" data-color="Medici Red"></span>
+                            <span class="color-dot" style="background: #DAA520" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #000" data-color="Noir"></span>
+                            <span class="color-dot" style="background: #FFFFF0" data-color="Ivory"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Esclusivo</div>
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Marble Linen Trousers</h3>
+                        <p class="product-price">€265.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #D3D3D3" data-color="Marble"></span>
+                            <span class="color-dot" style="background: #F5F5DC" data-color="Cream"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #2F2F2F" data-color="Charcoal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.4s">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Venetian Brocade Coat</h3>
+                        <p class="product-price">€595.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #191970" data-color="Midnight"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Crimson"></span>
+                            <span class="color-dot" style="background: #DAA520" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #2F4F4F" data-color="Forest"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.5s">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Limitato</div>
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Renaissance Camisole</h3>
+                        <p class="product-price">€198.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #FBF7F0; border: 1px solid #ddd" data-color="Pearl"></span>
+                            <span class="color-dot" style="background: #DAA520" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #000" data-color="Noir"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.6s">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <div class="golden-border-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tuscan Wool Scarf</h3>
+                        <p class="product-price">€145.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #2F4F4F" data-color="Forest"></span>
+                            <span class="color-dot" style="background: #DAA520" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #D3D3D3" data-color="Marble"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Aggiungi al Carrello</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Heritage Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <div class="ornament-divider left">✦</div>
+                    <h2 class="section-title left">Our <span class="gold-text">Heritage</span></h2>
+                    <p>Founded in the artisan workshops of Florence, FIRENZE draws its soul from the masters of the Renaissance. Every stitch carries the spirit of Michelangelo's precision and Botticelli's grace.</p>
+                    <p>We source the finest Italian fabrics — Tuscan leathers, Venetian silks, Milanese woolens — crafting garments that are as much works of art as they are expressions of personal style.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">1987</span>
+                            <span class="stat-label">Founded</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Made in Italy</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3rd</span>
+                            <span class="stat-label">Generation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll" style="--delay: 0.3s">
+                    <div class="about-img-placeholder" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="golden-frame-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-gold-line"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">FIRENZE</h3>
+                    <p><em>La moda è arte che si indossa.</em><br>Fashion is art you wear.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Esplora</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#atelier">Atelier</a></li>
+                        <li><a href="#products">Collezione</a></li>
+                        <li><a href="#about">Heritage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Servizio Clienti</h4>
+                    <ul>
+                        <li><a href="#">Spedizioni</a></li>
+                        <li><a href="#">Resi</a></li>
+                        <li><a href="#">Guida Taglie</a></li>
+                        <li><a href="#">Cura del Prodotto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Iscriviti per accesso esclusivo alle nuove collezioni.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="La tua email">
+                        <button>Iscriviti</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FIRENZE. Tutti i diritti riservati. Fatto con amore a Firenze.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

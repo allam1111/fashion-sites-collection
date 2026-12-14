@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seoul Style - K-Pop inspired Korean fashion store">
+    <title>SEOUL STYLE | K-Pop Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Spotlight Flash Intro -->
+    <div class="spotlight-intro" id="spotlightIntro">
+        <div class="spotlight-text">SEOUL STYLE</div>
+        <div class="spotlight-beam spotlight-beam-1"></div>
+        <div class="spotlight-beam spotlight-beam-2"></div>
+        <div class="spotlight-beam spotlight-beam-3"></div>
+    </div>
+
+    <!-- Star Bursts (decorative) -->
+    <div class="star-container" id="starContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-star">★</span> SEOUL STYLE
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#drops">New Drops</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434120/4434120-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🔥 TRENDING NOW</div>
+            <h1 class="hero-title">
+                <span class="title-line" data-delay="0">SEOUL</span>
+                <span class="title-line" data-delay="1">STYLE</span>
+            </h1>
+            <p class="hero-tagline">K-Pop Vibes • Korean Street Fashion • Idol Looks</p>
+            <a href="#drops" class="hero-btn">
+                <span>Shop New Drops</span>
+                <span class="btn-sparkle">✨</span>
+            </a>
+        </div>
+        <div class="disco-shimmer"></div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="drops" id="drops">
+        <div class="section-header">
+            <span class="section-emoji">💜</span>
+            <h2 class="section-title">New Drops</h2>
+            <p class="section-subtitle">Fresh fits inspired by your favorite idols</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">🔥 HOT</span>
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Idol Oversized Blazer</h3>
+                    <p class="product-price">₩89,000 <span class="price-usd">($68)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#FF1493" data-color="Hot Pink"></span>
+                        <span class="color-swatch" style="background:#8B00FF" data-color="Violet"></span>
+                        <span class="color-swatch" style="background:#000" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#DFFF00" data-color="Neon Yellow"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">NEW</span>
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Street Cargo Joggers</h3>
+                    <p class="product-price">₩65,000 <span class="price-usd">($50)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#000" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#8B00FF" data-color="Violet"></span>
+                        <span class="color-swatch" style="background:#888" data-color="Gray"></span>
+                        <span class="color-swatch" style="background:#FF1493" data-color="Pink"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Neon Cropped Hoodie</h3>
+                    <p class="product-price">₩55,000 <span class="price-usd">($42)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#DFFF00" data-color="Neon Yellow"></span>
+                        <span class="color-swatch" style="background:#FF1493" data-color="Hot Pink"></span>
+                        <span class="color-swatch" style="background:#fff; border: 1px solid #ddd" data-color="White"></span>
+                        <span class="color-swatch" style="background:#8B00FF" data-color="Violet"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">⚡ BESTSELLER</span>
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">K-Pop Graphic Tee</h3>
+                    <p class="product-price">₩39,000 <span class="price-usd">($30)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#fff; border:1px solid #ddd" data-color="White"></span>
+                        <span class="color-swatch" style="background:#000" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#FF1493" data-color="Pink"></span>
+                        <span class="color-swatch" style="background:#DFFF00" data-color="Neon"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Velvet Mini Skirt</h3>
+                    <p class="product-price">₩49,000 <span class="price-usd">($38)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#8B00FF" data-color="Violet"></span>
+                        <span class="color-swatch" style="background:#FF1493" data-color="Pink"></span>
+                        <span class="color-swatch" style="background:#000" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#555" data-color="Charcoal"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">LIMITED</span>
+                    <div class="card-sparkles"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Chain Harness Jacket</h3>
+                    <p class="product-price">₩120,000 <span class="price-usd">($92)</span></p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#000" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#8B00FF" data-color="Violet"></span>
+                        <span class="color-swatch" style="background:#FF1493" data-color="Pink"></span>
+                        <span class="color-swatch" style="background:#C0C0C0" data-color="Silver"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Bag ✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-wrapper">
+            <div class="about-content" data-animate>
+                <h2>We Are <span class="gradient-text">Seoul Style</span></h2>
+                <p>Born in the neon-lit streets of Gangnam and Hongdae, Seoul Style brings the energy of K-Pop fashion to the world. Every piece is designed to make you feel like the main character — bold, expressive, and unapologetically you.</p>
+                <p>From stage-worthy fits to everyday street style, we curate looks inspired by the icons who define Korean fashion culture. 💜</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>★ SEOUL STYLE</h3>
+                <p>K-Pop Vibes. Korean Street Fashion.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#">New Drops</a>
+                <a href="#">Bestsellers</a>
+                <a href="#">Idol Looks</a>
+                <a href="#">Sale</a>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <a href="#">Shipping Info</a>
+                <a href="#">Size Chart</a>
+                <a href="#">Returns</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Updated ✨</h4>
+                <p>Get the latest drops first</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Seoul Style. All Rights Reserved. 💜</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

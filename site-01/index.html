@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLÉGANCE — Timeless Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ÉLÉGANCE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/3753716/3753716-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">New Collection 2026</p>
+            <h1 class="hero-title">Timeless<br><em>Elegance</em></h1>
+            <p class="hero-desc">Discover curated pieces that transcend seasons and define your signature style.</p>
+            <a href="#shop" class="hero-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products" id="shop">
+        <div class="section-header fade-in">
+            <p class="section-subtitle">Curated For You</p>
+            <h2 class="section-title">Featured Pieces</h2>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Silk Evening Dress</h3>
+                    <p class="product-price">$485.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#2C2C2C" style="background:#2C2C2C;" title="Charcoal"></span>
+                        <span class="color-dot" data-color="#C5A258" style="background:#C5A258;" title="Gold"></span>
+                        <span class="color-dot" data-color="#8B2252" style="background:#8B2252;" title="Burgundy"></span>
+                        <span class="color-dot" data-color="#F5F0EB" style="background:#F5F0EB; border:1px solid #ccc;" title="Ivory"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Cashmere Overcoat</h3>
+                    <p class="product-price">$720.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#3a3a3a" style="background:#3a3a3a;" title="Noir"></span>
+                        <span class="color-dot" data-color="#8B7355" style="background:#8B7355;" title="Camel"></span>
+                        <span class="color-dot" data-color="#696969" style="background:#696969;" title="Slate"></span>
+                        <span class="color-dot" data-color="#F5F5DC" style="background:#F5F5DC; border:1px solid #ccc;" title="Cream"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Tailored Wool Blazer</h3>
+                    <p class="product-price">$395.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#d4a574" style="background:#d4a574;" title="Tan"></span>
+                        <span class="color-dot" data-color="#1C1C1C" style="background:#1C1C1C;" title="Black"></span>
+                        <span class="color-dot" data-color="#4A5568" style="background:#4A5568;" title="Graphite"></span>
+                        <span class="color-dot" data-color="#C5A258" style="background:#C5A258;" title="Gold"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Linen Palazzo Pants</h3>
+                    <p class="product-price">$265.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#f0e4d7" style="background:#f0e4d7; border:1px solid #ccc;" title="Linen"></span>
+                        <span class="color-dot" data-color="#2F2F2F" style="background:#2F2F2F;" title="Black"></span>
+                        <span class="color-dot" data-color="#7B8B6F" style="background:#7B8B6F;" title="Olive"></span>
+                        <span class="color-dot" data-color="#A0522D" style="background:#A0522D;" title="Sienna"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Velvet Midi Skirt</h3>
+                    <p class="product-price">$310.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#8B2252" style="background:#8B2252;" title="Burgundy"></span>
+                        <span class="color-dot" data-color="#191970" style="background:#191970;" title="Navy"></span>
+                        <span class="color-dot" data-color="#2F4F4F" style="background:#2F4F4F;" title="Forest"></span>
+                        <span class="color-dot" data-color="#C5A258" style="background:#C5A258;" title="Gold"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card fade-in">
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Limited</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Satin Wrap Blouse</h3>
+                    <p class="product-price">$245.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#C5A258" style="background:#C5A258;" title="Gold"></span>
+                        <span class="color-dot" data-color="#FFF8F0" style="background:#FFF8F0; border:1px solid #ccc;" title="Pearl"></span>
+                        <span class="color-dot" data-color="#1C1C1C" style="background:#1C1C1C;" title="Black"></span>
+                        <span class="color-dot" data-color="#CD853F" style="background:#CD853F;" title="Bronze"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container fade-in">
+            <div class="about-image" style="background: linear-gradient(135deg, #C5A258 0%, #e8d5b7 100%);"></div>
+            <div class="about-text">
+                <p class="section-subtitle">Our Philosophy</p>
+                <h2 class="section-title">Crafted with Intention</h2>
+                <p>At ÉLÉGANCE, we believe true luxury lies in simplicity. Every piece in our collection is thoughtfully designed using the finest materials, ensuring that each garment becomes a timeless addition to your wardrobe.</p>
+                <p>Founded in Paris, our atelier blends traditional craftsmanship with contemporary silhouettes, creating pieces that move with you through every chapter of life.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">ÉLÉGANCE</h3>
+                <p>Timeless fashion for the modern woman. Curated pieces that transcend trends.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>12 Rue de Rivoli, Paris</li>
+                    <li>hello@elegance.com</li>
+                    <li>+33 1 42 60 00 00</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ÉLÉGANCE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

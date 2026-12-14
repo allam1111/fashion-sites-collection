@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARITIME — Nautical Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Wave Canvas -->
+    <canvas id="waveCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-anchor">⚓</span> MARITIME
+            </a>
+            <ul class="nav-links">
+                <li><a href="#voyage">Voyage</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4253162/4253162-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="compass-icon">
+                <svg viewBox="0 0 80 80" class="compass-svg">
+                    <circle cx="40" cy="40" r="35" fill="none" stroke="#C4A35A" stroke-width="1.5"/>
+                    <circle cx="40" cy="40" r="30" fill="none" stroke="#003366" stroke-width="0.5"/>
+                    <polygon points="40,12 44,40 40,45 36,40" fill="#DC143C" opacity="0.8"/>
+                    <polygon points="40,68 44,40 40,35 36,40" fill="#003366" opacity="0.6"/>
+                    <circle cx="40" cy="40" r="3" fill="#C4A35A"/>
+                </svg>
+            </div>
+            <p class="hero-subtitle anchor-drop">— Set Sail in Style —</p>
+            <h1 class="hero-title anchor-drop">Navigate<br><em>Your Style</em></h1>
+            <p class="hero-desc anchor-drop">Premium nautical-inspired fashion for those who chart their own course</p>
+            <a href="#products" class="hero-btn anchor-drop">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">⚓ The Crew Collection</p>
+                <h2 class="section-title">Deck Essentials</h2>
+                <div class="rope-divider"></div>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">New Voyage</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Captain's Blazer</h3>
+                        <p class="product-price">$245.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#DC143C" data-color="Red" title="Crimson Red"></button>
+                            <button class="color-dot" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Harbour Stripe Tee</h3>
+                        <p class="product-price">$75.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#DC143C" data-color="Crimson" title="Crimson Red"></button>
+                            <button class="color-dot" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Deck Linen Shorts</h3>
+                        <p class="product-price">$95.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Sailor Knot Dress</h3>
+                        <p class="product-price">$185.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#DC143C" data-color="Crimson" title="Crimson Red"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Exclusive</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Regatta Windbreaker</h3>
+                        <p class="product-price">$195.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#DC143C" data-color="Crimson" title="Crimson Red"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-reveal>
+                    <div class="rope-border"></div>
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Portside Canvas Bag</h3>
+                        <p class="product-price">$85.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#C4A35A" data-color="Rope Tan" title="Rope Tan"></button>
+                            <button class="color-dot" style="background:#003366" data-color="Navy" title="Navy"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #003366" data-color="White" title="White"></button>
+                            <button class="color-dot" style="background:#DC143C" data-color="Crimson" title="Crimson Red"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>⚓ MARITIME</h4>
+                    <p>Nautical fashion for the modern seafarer. Inspired by ocean horizons and maritime heritage since 2024.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#">Voyage Collection</a></li>
+                        <li><a href="#">Shop All</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ship & Return</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Maritime. All rights reserved. ⚓</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDIK — Scandinavian Style</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">nordik</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right-group">
+                <div class="cart-icon" id="cartIcon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/5081182/5081182-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-tag">New Collection</span>
+            <h1 class="hero-title">Less is more.<br>Always has been.</h1>
+            <p class="hero-desc">Functional design meets effortless Scandinavian style. Clean lines, quality materials, lasting impact.</p>
+            <div class="hero-actions">
+                <a href="#shop" class="hero-btn-primary">Shop Now</a>
+                <a href="#about" class="hero-btn-secondary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+        <div class="section-header fade-minimal">
+            <span class="section-label">Products</span>
+            <h2 class="section-title">Essentials</h2>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Organic Cotton Tee</h3>
+                    <p class="product-price">$45</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#e8e8e8" style="background:#e8e8e8; border:1px solid #ccc;" title="Light Gray"></span>
+                        <span class="color-dot" data-color="#2D2D2D" style="background:#2D2D2D;" title="Black"></span>
+                        <span class="color-dot" data-color="#A8C5DA" style="background:#A8C5DA;" title="Pale Blue"></span>
+                        <span class="color-dot" data-color="#F5F5F5" style="background:#F5F5F5; border:1px solid #ccc;" title="Off White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Popular</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Merino Wool Sweater</h3>
+                    <p class="product-price">$120</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#2D2D2D" style="background:#2D2D2D;" title="Charcoal"></span>
+                        <span class="color-dot" data-color="#e8dfd4" style="background:#e8dfd4; border:1px solid #ccc;" title="Oat"></span>
+                        <span class="color-dot" data-color="#A8C5DA" style="background:#A8C5DA;" title="Sky"></span>
+                        <span class="color-dot" data-color="#c4a882" style="background:#c4a882;" title="Camel"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Relaxed Linen Shirt</h3>
+                    <p class="product-price">$85</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#A8C5DA" style="background:#A8C5DA;" title="Pale Blue"></span>
+                        <span class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF; border:1px solid #ccc;" title="White"></span>
+                        <span class="color-dot" data-color="#d4c9b8" style="background:#d4c9b8;" title="Sand"></span>
+                        <span class="color-dot" data-color="#2D2D2D" style="background:#2D2D2D;" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Tapered Chinos</h3>
+                    <p class="product-price">$95</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#d4c9b8" style="background:#d4c9b8;" title="Sand"></span>
+                        <span class="color-dot" data-color="#2D2D2D" style="background:#2D2D2D;" title="Charcoal"></span>
+                        <span class="color-dot" data-color="#556B2F" style="background:#556B2F;" title="Olive"></span>
+                        <span class="color-dot" data-color="#F5F5F5" style="background:#F5F5F5; border:1px solid #ccc;" title="Stone"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Minimal Parka Jacket</h3>
+                    <p class="product-price">$245</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#f5f5f0" style="background:#f5f5f0; border:1px solid #ccc;" title="Off White"></span>
+                        <span class="color-dot" data-color="#2D2D2D" style="background:#2D2D2D;" title="Black"></span>
+                        <span class="color-dot" data-color="#6B7B6E" style="background:#6B7B6E;" title="Sage"></span>
+                        <span class="color-dot" data-color="#A8C5DA" style="background:#A8C5DA;" title="Ice Blue"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card fade-minimal">
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Knit Beanie</h3>
+                    <p class="product-price">$35</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#6B7B6E" style="background:#6B7B6E;" title="Sage"></span>
+                        <span class="color-dot" data-color="#2D2D2D" style="background:#2D2D2D;" title="Black"></span>
+                        <span class="color-dot" data-color="#e8dfd4" style="background:#e8dfd4; border:1px solid #ccc;" title="Cream"></span>
+                        <span class="color-dot" data-color="#A8C5DA" style="background:#A8C5DA;" title="Blue"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn active">One Size</button>
+                    </div>
+                    <button class="add-to-cart">Add to bag</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container fade-minimal">
+            <div class="about-text">
+                <span class="section-label">About</span>
+                <h2 class="section-title">Designed for<br>everyday life.</h2>
+                <p>NORDIK creates clothing that fits naturally into your daily rhythm. We believe great design is invisible — it simply works. Our pieces are made from sustainable materials, built to last, and designed to pair effortlessly with anything in your wardrobe.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Organic Materials</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3yr</span>
+                        <span class="stat-label">Guaranteed Wear</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Carbon Footprint</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image" style="background: linear-gradient(180deg, #e8e4de, #f5f5f0, #A8C5DA);"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">nordik</h3>
+                <p>Simple, sustainable, Scandinavian. Clothing designed for the way you live.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Bestsellers</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Stockholm, Sweden</li>
+                    <li>hello@nordik.se</li>
+                    <li>+46 8 123 456</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 nordik. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

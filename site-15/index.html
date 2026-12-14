@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IVY LEAGUE - Classic Preppy Fashion Collection">
+    <title>IVY LEAGUE | Classic Preppy Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Serif+Pro:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Stripe Reveal Overlay -->
+    <div class="stripe-reveal" id="stripeReveal">
+        <div class="stripe" style="background:#001F3F"></div>
+        <div class="stripe" style="background:#C62828"></div>
+        <div class="stripe" style="background:#4CBB17"></div>
+        <div class="stripe" style="background:#001F3F"></div>
+        <div class="stripe" style="background:#C62828"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">IVY LEAGUE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#heritage">Heritage</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4253236/4253236-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-crest">⚜</div>
+            <p class="hero-subtitle slide-from-left">Est. 1962 — Classic American Style</p>
+            <h1 class="hero-title slide-from-right">IVY LEAGUE</h1>
+            <p class="hero-desc slide-from-left">Timeless preppy fashion, impeccably tailored</p>
+            <a href="#collection" class="hero-btn slide-from-right">Shop the Collection</a>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <div class="prep-stripe"></div>
+            <h2 class="section-title">The Classics</h2>
+            <p class="section-subtitle">Polished pieces for the modern gentleman & lady</p>
+            <div class="prep-stripe"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-reveal="left">
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Navy Blazer</h3>
+                    <p class="product-price">$285.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                        <span class="color-dot" style="background:#C62828" data-color="Red"></span>
+                        <span class="color-dot" style="background:#4CBB17" data-color="Kelly Green"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-reveal="right">
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Striped Rugby Polo</h3>
+                    <p class="product-price">$98.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#C62828" data-color="Red"></span>
+                        <span class="color-dot" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#4CBB17" data-color="Kelly Green"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-reveal="left">
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Cable Knit Sweater</h3>
+                    <p class="product-price">$145.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#4CBB17" data-color="Kelly Green"></span>
+                        <span class="color-dot" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                        <span class="color-dot" style="background:#C62828" data-color="Red"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-reveal="right">
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Classic</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Chino Trousers</h3>
+                    <p class="product-price">$115.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#D4AF37" data-color="Khaki"></span>
+                        <span class="color-dot" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                        <span class="color-dot" style="background:#4CBB17" data-color="Kelly Green"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-reveal="left">
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Oxford Button-Down</h3>
+                    <p class="product-price">$88.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#87CEEB" data-color="Light Blue"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                        <span class="color-dot" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#C62828" data-color="Red"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-reveal="right">
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Premium</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Plaid Skirt</h3>
+                    <p class="product-price">$125.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#001F3F" data-color="Navy"></span>
+                        <span class="color-dot" style="background:#C62828" data-color="Red"></span>
+                        <span class="color-dot" style="background:#4CBB17" data-color="Kelly Green"></span>
+                        <span class="color-dot" style="background:#FFFFF0; border:1px solid #ddd" data-color="Ivory"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage Section -->
+    <section class="heritage" id="heritage">
+        <div class="heritage-container">
+            <div class="heritage-content" data-reveal="left">
+                <div class="prep-stripe"></div>
+                <h2>A Legacy of Style</h2>
+                <p>Since 1962, IVY LEAGUE has been the definitive name in classic American preppy fashion. From the hallowed halls of New England universities to the yacht clubs of the Eastern Seaboard, our garments embody a tradition of understated sophistication and timeless quality.</p>
+                <p>Each piece is crafted from the finest materials—Egyptian cotton, Scottish cashmere, and Italian wool—because true style never goes out of fashion.</p>
+                <div class="prep-stripe"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">⚜ IVY LEAGUE</h3>
+                    <p>Classic preppy fashion since 1962. Timeless style for the modern era.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#heritage">Heritage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>info@ivyleague.com</p>
+                    <p>+1 (555) 196-2000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IVY LEAGUE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

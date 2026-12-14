@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON LUXE — Haute Couture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <ul class="nav-left" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Collections</a></li>
+            </ul>
+            <a href="#" class="logo">
+                <span class="logo-top">MAISON</span>
+                <span class="logo-bottom">LUXE</span>
+            </a>
+            <ul class="nav-right">
+                <li><a href="#about">Atelier</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Collections</a></li>
+            <li><a href="#about">Atelier</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/3753462/3753462-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-line reveal-text"></div>
+            <p class="hero-subtitle reveal-text">Autumn / Winter 2026</p>
+            <h1 class="hero-title reveal-text">The Art of<br><em>Refined Luxury</em></h1>
+            <a href="#shop" class="hero-btn reveal-text">View Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+        <div class="section-header parallax-element">
+            <p class="section-eyebrow">Exclusive Pieces</p>
+            <h2 class="section-title">The Collection</h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;"></div>
+                    <div class="product-overlay">
+                        <span>Quick View</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Dresses</p>
+                    <h3 class="product-name">Duchess Silk Gown</h3>
+                    <p class="product-price">€2,450</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#d4b8a0" style="background:#d4b8a0;" title="Champagne"></span>
+                        <span class="color-dot" data-color="#1B2A4A" style="background:#1B2A4A;" title="Navy"></span>
+                        <span class="color-dot" data-color="#B76E79" style="background:#B76E79;" title="Rose"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Noir"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>XS</option><option>S</option><option>M</option>
+                            <option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">New Season</span>
+                    </div>
+                    <div class="product-overlay"><span>Quick View</span></div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Outerwear</p>
+                    <h3 class="product-name">Wool Cashmere Cape</h3>
+                    <p class="product-price">€3,180</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#1B2A4A" style="background:#1B2A4A;" title="Navy"></span>
+                        <span class="color-dot" data-color="#8B7355" style="background:#8B7355;" title="Camel"></span>
+                        <span class="color-dot" data-color="#4a4a4a" style="background:#4a4a4a;" title="Charcoal"></span>
+                        <span class="color-dot" data-color="#F5F0EB" style="background:#F5F0EB; border:1px solid #ccc;" title="Ivory"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>XS</option><option>S</option><option>M</option>
+                            <option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;"></div>
+                    <div class="product-overlay"><span>Quick View</span></div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Tops</p>
+                    <h3 class="product-name">Rose Gold Embroidered Blouse</h3>
+                    <p class="product-price">€1,290</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#B76E79" style="background:#B76E79;" title="Rose Gold"></span>
+                        <span class="color-dot" data-color="#FAFAF5" style="background:#FAFAF5; border:1px solid #ccc;" title="Cream"></span>
+                        <span class="color-dot" data-color="#1B2A4A" style="background:#1B2A4A;" title="Navy"></span>
+                        <span class="color-dot" data-color="#2F2F2F" style="background:#2F2F2F;" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>XS</option><option>S</option><option>M</option>
+                            <option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;"></div>
+                    <div class="product-overlay"><span>Quick View</span></div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Trousers</p>
+                    <h3 class="product-name">High-Waist Palazzo Trousers</h3>
+                    <p class="product-price">€980</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#f5f0eb" style="background:#f5f0eb; border:1px solid #ccc;" title="Ivory"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                        <span class="color-dot" data-color="#1B2A4A" style="background:#1B2A4A;" title="Navy"></span>
+                        <span class="color-dot" data-color="#B76E79" style="background:#B76E79;" title="Rose"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>XS</option><option>S</option><option>M</option>
+                            <option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Exclusive</span>
+                    </div>
+                    <div class="product-overlay"><span>Quick View</span></div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Evening</p>
+                    <h3 class="product-name">Velvet Opera Coat</h3>
+                    <p class="product-price">€4,750</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#2a1a2e" style="background:#2a1a2e;" title="Plum"></span>
+                        <span class="color-dot" data-color="#1B2A4A" style="background:#1B2A4A;" title="Midnight"></span>
+                        <span class="color-dot" data-color="#8B0000" style="background:#8B0000;" title="Crimson"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Noir"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>XS</option><option>S</option><option>M</option>
+                            <option>L</option><option>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card parallax-element">
+                <div class="product-image-container">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;"></div>
+                    <div class="product-overlay"><span>Quick View</span></div>
+                </div>
+                <div class="product-info">
+                    <p class="product-category">Accessories</p>
+                    <h3 class="product-name">Leather Structured Handbag</h3>
+                    <p class="product-price">€1,850</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#c9b896" style="background:#c9b896;" title="Sand"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                        <span class="color-dot" data-color="#B76E79" style="background:#B76E79;" title="Rose"></span>
+                        <span class="color-dot" data-color="#8B4513" style="background:#8B4513;" title="Cognac"></span>
+                    </div>
+                    <div class="size-selector">
+                        <select class="size-dropdown">
+                            <option value="" disabled selected>Select Size</option>
+                            <option>Small</option><option>Medium</option><option>Large</option>
+                        </select>
+                    </div>
+                    <button class="add-to-cart">Add to Bag</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-left parallax-element">
+                <div class="about-image-tall" style="background: linear-gradient(160deg, #1B2A4A 0%, #B76E79 100%);"></div>
+            </div>
+            <div class="about-right parallax-element">
+                <p class="section-eyebrow">L'Atelier</p>
+                <h2 class="section-title">Where Craft<br>Meets Vision</h2>
+                <div class="title-line"></div>
+                <p>MAISON LUXE was born from a reverence for the haute couture tradition. Each piece is meticulously handcrafted in our Parisian atelier, where artisans with decades of experience bring our creative vision to life.</p>
+                <p>We source only the finest fabrics — Italian silks, Japanese denims, Scottish cashmere — to create garments worthy of your most extraordinary moments.</p>
+                <a href="#shop" class="about-link">Discover Our Craft →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="footer-logo-section">
+                <span class="footer-logo-top">MAISON</span>
+                <span class="footer-logo-bottom">LUXE</span>
+            </div>
+        </div>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Collections</a></li>
+                    <li><a href="#about">Atelier</a></li>
+                    <li><a href="#">Lookbook</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Client Care</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">Private Appointments</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Maison</h4>
+                <ul>
+                    <li>24 Avenue Montaigne</li>
+                    <li>75008 Paris, France</li>
+                    <li>atelier@maisonluxe.com</li>
+                    <li>+33 1 53 67 00 00</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MAISON LUXE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

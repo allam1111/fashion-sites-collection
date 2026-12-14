@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HERITAGE — Afrocentric Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">HERITAGE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4057271/4057271-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="weave-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">African Heritage Collection</div>
+            <h1 class="hero-title animate-on-scroll">Wear Your <span class="gold-text">Roots</span></h1>
+            <p class="hero-subtitle animate-on-scroll">Bold fabrics. Ancient patterns. Modern elegance. Celebrating the richness of African heritage through fashion.</p>
+            <a href="#products" class="hero-btn drum-pulse">Explore Collection</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Collections Banner -->
+    <section class="collections-banner" id="collections">
+        <div class="container">
+            <div class="pattern-divider"></div>
+            <h2 class="section-title animate-on-scroll">Our <span class="gold-text">Heritage</span> Collections</h2>
+            <p class="section-desc animate-on-scroll">Each piece tells a story woven through generations of African artistry</p>
+            <div class="collection-grid">
+                <div class="collection-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="collection-img" style="background: linear-gradient(135deg, #E5A100, #8B0000)"></div>
+                    <h3>Kente Royale</h3>
+                    <p>Traditional meets contemporary</p>
+                </div>
+                <div class="collection-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="collection-img" style="background: linear-gradient(135deg, #00853E, #654321)"></div>
+                    <h3>Earth & Spirit</h3>
+                    <p>Nature-inspired silhouettes</p>
+                </div>
+                <div class="collection-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="collection-img" style="background: linear-gradient(135deg, #654321, #E5A100)"></div>
+                    <h3>Urban Tribe</h3>
+                    <p>Street-ready heritage pieces</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="pattern-divider"></div>
+            <h2 class="section-title animate-on-scroll">Featured <span class="gold-text">Pieces</span></h2>
+            <p class="section-desc animate-on-scroll">Handcrafted with love, inspired by Africa</p>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">New</div>
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Kente Blazer</h3>
+                        <p class="product-price">$189.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #E5A100" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #00853E" data-color="Green"></span>
+                            <span class="color-dot" style="background: #654321" data-color="Brown"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ankara Wrap Dress</h3>
+                        <p class="product-price">$145.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #E5A100" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #00853E" data-color="Green"></span>
+                            <span class="color-dot" style="background: #2F4F4F" data-color="Teal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Popular</div>
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Dashiki Tunic</h3>
+                        <p class="product-price">$98.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #00853E" data-color="Green"></span>
+                            <span class="color-dot" style="background: #E5A100" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #000000" data-color="Black"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.4s">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mudcloth Joggers</h3>
+                        <p class="product-price">$112.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #654321" data-color="Brown"></span>
+                            <span class="color-dot" style="background: #000000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #8B8378" data-color="Taupe"></span>
+                            <span class="color-dot" style="background: #E5A100" data-color="Gold"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.5s">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Limited</div>
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tribal Print Hoodie</h3>
+                        <p class="product-price">$135.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #E5A100" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #00853E" data-color="Green"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #654321" data-color="Brown"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn active" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.6s">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <div class="kente-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Beaded Kimono Jacket</h3>
+                        <p class="product-price">$225.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #2F4F4F" data-color="Teal"></span>
+                            <span class="color-dot" style="background: #E5A100" data-color="Gold"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Red"></span>
+                            <span class="color-dot" style="background: #654321" data-color="Brown"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart drum-pulse">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <div class="pattern-divider"></div>
+                    <h2 class="section-title">Our <span class="gold-text">Story</span></h2>
+                    <p>HERITAGE is more than a fashion brand — it's a celebration of African culture, artistry, and identity. Each garment is crafted with respect for the traditions that inspire it, blending ancestral patterns with modern silhouettes.</p>
+                    <p>From the vibrant Kente cloth of Ghana to the intricate Ankara prints of West Africa, our designs honor the rich tapestry of the African continent while creating pieces that belong in the modern world.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Artisan Partners</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">African Nations</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Ethically Made</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll" style="--delay: 0.2s">
+                    <div class="about-img-placeholder" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-pattern"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">HERITAGE</h3>
+                    <p>Celebrating African heritage through fashion. Bold, beautiful, and authentically crafted.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Connected</h4>
+                    <p>Join our community for exclusive drops and cultural stories.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Your email">
+                        <button class="drum-pulse">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HERITAGE. All rights reserved. Crafted with love for Africa.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

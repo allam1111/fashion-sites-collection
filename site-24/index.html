@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aquarelle - Watercolor dream fashion and bohemian clothing">
+    <title>AQUARELLE | Watercolor Dream Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Paint Splash Reveal -->
+    <div class="paint-splash-overlay" id="paintSplash">
+        <div class="splash splash-1"></div>
+        <div class="splash splash-2"></div>
+        <div class="splash splash-3"></div>
+        <div class="splash-logo">Aquarelle</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Aquarelle</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4620507/4620507-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="watercolor-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-pre">~ Wearable Art ~</p>
+            <h1 class="hero-title">Aquarelle</h1>
+            <p class="hero-tagline">Where Fashion Meets the Canvas</p>
+            <a href="#collection" class="hero-btn">
+                <span>Explore Collection</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <h2 class="section-title">The Collection</h2>
+            <div class="brushstroke-underline"></div>
+            <p class="section-subtitle">Hand-painted dreams, ready to wear</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Watercolor Silk Dress</h3>
+                    <p class="product-price">$245.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#6CA0DC" data-color="Watercolor Blue"></span>
+                        <span class="color-swatch" style="background:#DE6FA1" data-color="Blush"></span>
+                        <span class="color-swatch" style="background:#F0E68C" data-color="Soft Yellow"></span>
+                        <span class="color-swatch" style="background:#9DC183" data-color="Sage"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Artisan</span>
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Bohemian Floral Kimono</h3>
+                    <p class="product-price">$198.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#DE6FA1" data-color="Blush"></span>
+                        <span class="color-swatch" style="background:#DDA0DD" data-color="Plum"></span>
+                        <span class="color-swatch" style="background:#FFFEF7; border:1px solid #ddd" data-color="Cream"></span>
+                        <span class="color-swatch" style="background:#6CA0DC" data-color="Blue"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Canvas Painter's Pants</h3>
+                    <p class="product-price">$155.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#F0E68C" data-color="Yellow"></span>
+                        <span class="color-swatch" style="background:#FFFEF7; border:1px solid #ddd" data-color="Cream"></span>
+                        <span class="color-swatch" style="background:#D2B48C" data-color="Tan"></span>
+                        <span class="color-swatch" style="background:#9DC183" data-color="Sage"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Favorite</span>
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Brushstroke Wrap Top</h3>
+                    <p class="product-price">$128.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#9DC183" data-color="Sage"></span>
+                        <span class="color-swatch" style="background:#6CA0DC" data-color="Blue"></span>
+                        <span class="color-swatch" style="background:#DE6FA1" data-color="Blush"></span>
+                        <span class="color-swatch" style="background:#F0E68C" data-color="Yellow"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pigment Linen Scarf</h3>
+                    <p class="product-price">$78.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#DDA0DD" data-color="Lilac"></span>
+                        <span class="color-swatch" style="background:#DE6FA1" data-color="Blush"></span>
+                        <span class="color-swatch" style="background:#6CA0DC" data-color="Blue"></span>
+                        <span class="color-swatch" style="background:#F0E68C" data-color="Yellow"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Limited</span>
+                    <div class="watercolor-texture"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Palette Maxi Skirt</h3>
+                    <p class="product-price">$189.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#6CA0DC" data-color="Blue"></span>
+                        <span class="color-swatch" style="background:#DE6FA1" data-color="Blush"></span>
+                        <span class="color-swatch" style="background:#9DC183" data-color="Sage"></span>
+                        <span class="color-swatch" style="background:#FFFEF7; border:1px solid #ddd" data-color="Cream"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="story-container" data-animate>
+            <h2>Our Story</h2>
+            <div class="brushstroke-underline"></div>
+            <p>Aquarelle was born from a simple belief: that clothing can be a canvas for self-expression. Every piece in our collection draws inspiration from the fluid, unpredictable beauty of watercolor painting — blending colors, textures, and emotions into wearable art.</p>
+            <p>Our artisan designers hand-select fabrics that flow like pigment on wet paper, creating garments that are as unique as the person wearing them.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Aquarelle</h3>
+                <p>Where Fashion Meets the Canvas</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#">New Arrivals</a>
+                <a href="#">Bestsellers</a>
+                <a href="#">Collections</a>
+                <a href="#">Sale</a>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Inspired</h4>
+                <p>Join our creative community</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aquarelle. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

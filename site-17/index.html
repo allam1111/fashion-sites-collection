@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAHARA — Desert Nomad Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sand Drift Overlay -->
+    <div class="sand-drift-container" id="sandDrift"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">S A H A R A</a>
+            <ul class="nav-links">
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434074/4434074-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="heat-shimmer"></div>
+        </div>
+        <div class="hero-content dust-reveal">
+            <p class="hero-subtitle">— Wander Beyond —</p>
+            <h1 class="hero-title">The Spirit<br>of the <em>Desert</em></h1>
+            <p class="hero-desc">Earth-toned essentials crafted for the modern nomad. Wear the warmth of the sands.</p>
+            <a href="#products" class="hero-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">The Collection</p>
+                <h2 class="section-title">Nomad Essentials</h2>
+                <div class="sand-line"></div>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">New Arrival</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Dune Linen Tunic</h3>
+                        <p class="product-price">$165.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                            <button class="color-dot" style="background:#FAF0E6" data-color="Sand" title="Sand"></button>
+                            <button class="color-dot" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                            <button class="color-dot" style="background:#DCAE96" data-color="Dusty Rose" title="Dusty Rose"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Caravan Wide Pants</h3>
+                        <p class="product-price">$145.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                            <button class="color-dot" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                            <button class="color-dot" style="background:#5C4033" data-color="Earth Brown" title="Earth Brown"></button>
+                            <button class="color-dot" style="background:#FAF0E6" data-color="Sand" title="Sand"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oasis Wrap Dress</h3>
+                        <p class="product-price">$210.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#DCAE96" data-color="Dusty Rose" title="Dusty Rose"></button>
+                            <button class="color-dot" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                            <button class="color-dot" style="background:#FAF0E6" data-color="Sand" title="Sand"></button>
+                            <button class="color-dot" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bedouin Leather Vest</h3>
+                        <p class="product-price">$285.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#5C4033" data-color="Earth Brown" title="Earth Brown"></button>
+                            <button class="color-dot" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                            <button class="color-dot" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                            <button class="color-dot" style="background:#DCAE96" data-color="Dusty Rose" title="Dusty Rose"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mirage Sheer Kaftan</h3>
+                        <p class="product-price">$175.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FAF0E6" data-color="Sand" title="Sand"></button>
+                            <button class="color-dot" style="background:#DCAE96" data-color="Dusty Rose" title="Dusty Rose"></button>
+                            <button class="color-dot" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                            <button class="color-dot" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Limited</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Nomad Cargo Shorts</h3>
+                        <p class="product-price">$125.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#A0522D" data-color="Burnt Sienna" title="Burnt Sienna"></button>
+                            <button class="color-dot" style="background:#5C4033" data-color="Earth Brown" title="Earth Brown"></button>
+                            <button class="color-dot" style="background:#FAF0E6" data-color="Sand" title="Sand"></button>
+                            <button class="color-dot" style="background:#B8860B" data-color="Deep Gold" title="Deep Gold"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>S A H A R A</h4>
+                    <p>Fashion inspired by the vast beauty of the desert. Every piece carries the warmth of ancient sands.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sahara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

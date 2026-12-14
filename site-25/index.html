@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marblé - Marble and luxe fashion house">
+    <title>MARBLÉ | Marble & Luxe Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Marble Texture Reveal -->
+    <div class="marble-reveal" id="marbleReveal">
+        <div class="marble-texture-bg"></div>
+        <div class="reveal-logo">MARBLÉ</div>
+        <div class="golden-line-anim"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">MARBLÉ</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">Maison</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4488316/4488316-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-golden-line hero-line-top"></div>
+            <p class="hero-pre">LUXURY REDEFINED</p>
+            <h1 class="hero-title">MARBLÉ</h1>
+            <p class="hero-tagline">Carved in Stone. Draped in Elegance.</p>
+            <a href="#collection" class="hero-btn">
+                <span>Discover the Collection</span>
+            </a>
+            <div class="hero-golden-line hero-line-bottom"></div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <div class="golden-divider"></div>
+            <h2 class="section-title">The Collection</h2>
+            <p class="section-subtitle">Where marble meets haute couture</p>
+            <div class="golden-divider"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Marble Veined Blazer</h3>
+                    <p class="product-price">$680.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background: linear-gradient(135deg, #F5F5F5, #9E9E9E)" data-color="Marble White"></span>
+                        <span class="color-swatch" style="background:#212121" data-color="Matte Black"></span>
+                        <span class="color-swatch" style="background:#B76E79" data-color="Rose Gold"></span>
+                        <span class="color-swatch" style="background:#9E9E9E" data-color="Veined Gray"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Luxe</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Rose Gold Silk Gown</h3>
+                    <p class="product-price">$920.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#B76E79" data-color="Rose Gold"></span>
+                        <span class="color-swatch" style="background:#212121" data-color="Matte Black"></span>
+                        <span class="color-swatch" style="background:#F5F5F5; border:1px solid #ddd" data-color="Marble White"></span>
+                        <span class="color-swatch" style="background:#D4AF37" data-color="Gold"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Obsidian Tailored Pants</h3>
+                    <p class="product-price">$480.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#212121" data-color="Matte Black"></span>
+                        <span class="color-swatch" style="background:#9E9E9E" data-color="Gray"></span>
+                        <span class="color-swatch" style="background:#F5F5F5; border:1px solid #ddd" data-color="White"></span>
+                        <span class="color-swatch" style="background:#B76E79" data-color="Rose Gold"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Exclusive</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Statuesque Draped Top</h3>
+                    <p class="product-price">$350.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#9E9E9E" data-color="Gray"></span>
+                        <span class="color-swatch" style="background:#B76E79" data-color="Rose Gold"></span>
+                        <span class="color-swatch" style="background:#F5F5F5; border:1px solid #ddd" data-color="White"></span>
+                        <span class="color-swatch" style="background:#212121" data-color="Black"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gilded Column Skirt</h3>
+                    <p class="product-price">$520.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#D4AF37" data-color="Gold"></span>
+                        <span class="color-swatch" style="background:#212121" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#B76E79" data-color="Rose Gold"></span>
+                        <span class="color-swatch" style="background:#F5F5F5; border:1px solid #ddd" data-color="White"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="luxe-shimmer"></div>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Limited</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Quarry Cashmere Coat</h3>
+                    <p class="product-price">$1,250.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background: linear-gradient(135deg, #F5F5F5, #9E9E9E)" data-color="Marble"></span>
+                        <span class="color-swatch" style="background:#212121" data-color="Black"></span>
+                        <span class="color-swatch" style="background:#B76E79" data-color="Rose Gold"></span>
+                        <span class="color-swatch" style="background:#8B7D6B" data-color="Taupe"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container" data-animate>
+            <h2>La Maison</h2>
+            <div class="golden-divider-sm"></div>
+            <p>Marblé draws its inspiration from the timeless beauty of sculptured stone. Each garment is a study in contrasts — the strength of marble and the softness of silk, the permanence of stone and the fluidity of movement.</p>
+            <p>Founded on the principle that luxury should feel as natural as veined marble, our collection transforms raw elegance into wearable sculpture.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>MARBLÉ</h3>
+                <p>Carved in Stone. Draped in Elegance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#">New Arrivals</a>
+                <a href="#">The Collection</a>
+                <a href="#">Exclusives</a>
+                <a href="#">Archive</a>
+            </div>
+            <div class="footer-col">
+                <h4>Client Care</h4>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Appointments</a>
+            </div>
+            <div class="footer-col">
+                <h4>The Atelier</h4>
+                <p>Receive private access to new collections</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Marblé. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VELOCITY - High-performance athletic wear for champions. Push beyond limits with our sport-engineered collection.">
+    <meta name="keywords" content="athletic wear, sportswear, performance clothing, fitness apparel, gym wear">
+    <title>VELOCITY | Athletic Performance Wear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bolt">⚡</span>VELOCITY
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gear">Gear</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4488284/4488284-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag">NEW SEASON 2026</div>
+            <h1 class="hero-title">
+                <span class="title-line" data-line="1">PUSH</span>
+                <span class="title-line" data-line="2">BEYOND</span>
+                <span class="title-line title-outline" data-line="3">LIMITS</span>
+            </h1>
+            <p class="hero-desc">Performance-engineered athletic wear for those who never stop.</p>
+            <a href="#gear" class="hero-btn">
+                SHOP NOW
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Products</span></div>
+            <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Athletes</span></div>
+            <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Rating</span></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="gear-section" id="gear">
+        <div class="section-header">
+            <span class="section-tag">// LATEST GEAR</span>
+            <h2 class="section-title">Performance Collection</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">NEW</div>
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pro Training Tee</h3>
+                    <p class="product-price">$65.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#0095FF" style="background:#0095FF" title="Electric Blue"></span>
+                        <span class="color-option" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                        <span class="color-option" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#FFFFFF" style="background:#FFFFFF; border:2px solid #ddd;" title="White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">HOT</div>
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Flex Running Shorts</h3>
+                    <p class="product-price">$55.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                        <span class="color-option" data-color="#0095FF" style="background:#0095FF" title="Blue"></span>
+                        <span class="color-option" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#333" style="background:#333" title="Charcoal"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Storm Windbreaker</h3>
+                    <p class="product-price">$120.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#0095FF" style="background:#0095FF" title="Blue"></span>
+                        <span class="color-option" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                        <span class="color-option" data-color="#FFFFFF" style="background:#FFFFFF; border:2px solid #ddd;" title="White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">BEST</div>
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Impact Training Hoodie</h3>
+                    <p class="product-price">$95.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#0095FF" style="background:#0095FF" title="Blue"></span>
+                        <span class="color-option" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                        <span class="color-option" data-color="#aaa" style="background:#aaa" title="Grey"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Compression Leggings</h3>
+                    <p class="product-price">$75.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#333" style="background:#333" title="Charcoal"></span>
+                        <span class="color-option" data-color="#0095FF" style="background:#0095FF" title="Blue"></span>
+                        <span class="color-option" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">LTD</div>
+                    <div class="energy-stripe"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Velocity Track Jacket</h3>
+                    <p class="product-price">$140.00</p>
+                    <div class="color-picker">
+                        <span class="color-option active" data-color="#FF6600" style="background:#FF6600" title="Orange"></span>
+                        <span class="color-option" data-color="#0095FF" style="background:#0095FF" title="Blue"></span>
+                        <span class="color-option" data-color="#1A1A2E" style="background:#1A1A2E" title="Dark"></span>
+                        <span class="color-option" data-color="#FFFFFF" style="background:#FFFFFF; border:2px solid #ddd;" title="White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="sz-btn" data-size="XS">XS</button>
+                        <button class="sz-btn" data-size="S">S</button>
+                        <button class="sz-btn active" data-size="M">M</button>
+                        <button class="sz-btn" data-size="L">L</button>
+                        <button class="sz-btn" data-size="XL">XL</button>
+                        <button class="sz-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>⚡ VELOCITY</h4>
+                <p>Engineered for athletes. Built for performance. Designed to push you beyond your limits.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#gear">Gear</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>team@velocity.sport</p>
+                <p>+1 (800) VEL-CITY</p>
+                <p>Los Angeles, CA</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VELOCITY. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CÔTE D'AZUR - Mediterranean Summer Resort Wear Collection">
+    <title>CÔTE D'AZUR | Mediterranean Summer Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sun Ray Burst Overlay -->
+    <div class="sun-ray-overlay" id="sunRayOverlay">
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+        <div class="sun-ray"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">CÔTE D'AZUR</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/5081298/5081298-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="wave-header">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path class="wave-path wave-1" d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,30 1440,60 L1440,120 L0,120 Z"/>
+                <path class="wave-path wave-2" d="M0,80 C360,20 720,100 1080,40 C1260,20 1380,80 1440,50 L1440,120 L0,120 Z"/>
+            </svg>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Summer 2026 Collection</p>
+            <h1 class="hero-title">CÔTE D'AZUR</h1>
+            <p class="hero-desc">Sun-kissed elegance from the Mediterranean coast</p>
+            <a href="#collection" class="hero-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <h2 class="section-title">Summer Resort Wear</h2>
+            <p class="section-subtitle">Effortless Mediterranean style for your sun-soaked getaway</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Riviera Linen Shirt</h3>
+                    <p class="product-price">$128.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#006994" data-color="Mediterranean Blue"></span>
+                        <span class="color-dot" style="background:#FFF9F0; border:1px solid #ddd" data-color="Sand White"></span>
+                        <span class="color-dot" style="background:#CC5803" data-color="Terracotta"></span>
+                        <span class="color-dot" style="background:#6B8E23" data-color="Olive"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Terracotta Wrap Dress</h3>
+                    <p class="product-price">$189.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#CC5803" data-color="Terracotta"></span>
+                        <span class="color-dot" style="background:#006994" data-color="Mediterranean Blue"></span>
+                        <span class="color-dot" style="background:#FFF9F0; border:1px solid #ddd" data-color="Sand White"></span>
+                        <span class="color-dot" style="background:#D2691E" data-color="Sienna"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Olive Palazzo Pants</h3>
+                    <p class="product-price">$145.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#6B8E23" data-color="Olive"></span>
+                        <span class="color-dot" style="background:#006994" data-color="Mediterranean Blue"></span>
+                        <span class="color-dot" style="background:#FFF9F0; border:1px solid #ddd" data-color="Sand White"></span>
+                        <span class="color-dot" style="background:#CC5803" data-color="Terracotta"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Limited</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Azure Silk Blouse</h3>
+                    <p class="product-price">$165.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#87CEEB" data-color="Sky Blue"></span>
+                        <span class="color-dot" style="background:#006994" data-color="Mediterranean Blue"></span>
+                        <span class="color-dot" style="background:#FFF9F0; border:1px solid #ddd" data-color="Sand White"></span>
+                        <span class="color-dot" style="background:#6B8E23" data-color="Olive"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Sandy Crochet Top</h3>
+                    <p class="product-price">$98.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#F4A460" data-color="Sandy"></span>
+                        <span class="color-dot" style="background:#FFF9F0; border:1px solid #ddd" data-color="Sand White"></span>
+                        <span class="color-dot" style="background:#CC5803" data-color="Terracotta"></span>
+                        <span class="color-dot" style="background:#6B8E23" data-color="Olive"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Resort Maxi Skirt</h3>
+                    <p class="product-price">$156.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#E0C097" data-color="Sand"></span>
+                        <span class="color-dot" style="background:#CC5803" data-color="Terracotta"></span>
+                        <span class="color-dot" style="background:#006994" data-color="Mediterranean Blue"></span>
+                        <span class="color-dot" style="background:#6B8E23" data-color="Olive"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content" data-reveal>
+                <h2>The Mediterranean Spirit</h2>
+                <p>Born on the sun-drenched shores of the French Riviera, CÔTE D'AZUR captures the effortless elegance of Mediterranean living. Our resort wear is crafted from the finest natural fabrics—breathable linens, flowing silks, and soft cottons—designed to move with you from seaside cafés to sunset promenades.</p>
+                <p>Every piece tells a story of terracotta rooftops, azure waters, and olive groves swaying in the warm breeze.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path class="wave-path wave-footer" d="M0,40 C360,100 720,0 1080,60 C1260,80 1380,20 1440,40 L1440,0 L0,0 Z"/>
+            </svg>
+        </div>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">CÔTE D'AZUR</h3>
+                    <p>Mediterranean resort wear for the modern traveler.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>hello@cotedazur.com</p>
+                    <p>+33 4 93 00 00 00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CÔTE D'AZUR. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

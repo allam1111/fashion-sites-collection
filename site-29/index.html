@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHWARE — Minimalist Tech Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grid Background -->
+    <div class="grid-bg" id="gridBg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">TECH<span class="logo-accent">WARE</span></a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4620479/4620479-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag animate-on-scroll">[v2.6] System Update</div>
+            <h1 class="hero-title animate-on-scroll">Function Meets <span class="blue-text">Form</span></h1>
+            <p class="hero-subtitle animate-on-scroll">Performance-driven techwear for the digital age. Engineered fabrics. Clean aesthetics. Zero compromise.</p>
+            <div class="hero-actions animate-on-scroll">
+                <a href="#products" class="hero-btn primary">Shop Now →</a>
+                <a href="#features" class="hero-btn secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="tech-line"></div>
+            <h2 class="section-title animate-on-scroll">Core <span class="blue-text">Features</span></h2>
+            <p class="section-desc animate-on-scroll">Every piece engineered with purpose</p>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="feature-icon">
+                        <div class="circuit-dot"></div>
+                    </div>
+                    <div class="feature-img" style="background: linear-gradient(135deg, #2196F3, #607D8B)"></div>
+                    <h3>Adaptive Shell</h3>
+                    <p>Weather-responsive outerwear</p>
+                </div>
+                <div class="feature-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="feature-icon">
+                        <div class="circuit-dot"></div>
+                    </div>
+                    <div class="feature-img" style="background: linear-gradient(135deg, #607D8B, #000)"></div>
+                    <h3>Modular System</h3>
+                    <p>Interchangeable components</p>
+                </div>
+                <div class="feature-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="feature-icon">
+                        <div class="circuit-dot"></div>
+                    </div>
+                    <div class="feature-img" style="background: linear-gradient(135deg, #000, #2196F3)"></div>
+                    <h3>Tech Fabrics</h3>
+                    <p>Next-gen material science</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="tech-line"></div>
+            <h2 class="section-title animate-on-scroll">Product <span class="blue-text">Catalog</span></h2>
+            <p class="section-desc animate-on-scroll">Precision-engineered techwear essentials</p>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">New</div>
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Adaptive Shell Jacket</h3>
+                        <p class="product-price">$425.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #2196F3" data-color="Blue"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #607D8B" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #fff; border: 1px solid #ddd" data-color="White"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Stealth Cargo Pants</h3>
+                        <p class="product-price">$285.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #607D8B" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #455A64" data-color="Dark Slate"></span>
+                            <span class="color-dot" style="background: #37474F" data-color="Gunmetal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Bestseller</div>
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mesh Layer Vest</h3>
+                        <p class="product-price">$195.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #607D8B" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #2196F3" data-color="Blue"></span>
+                            <span class="color-dot" style="background: #fff; border: 1px solid #ddd" data-color="White"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.4s">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Data Stream Hoodie</h3>
+                        <p class="product-price">$165.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #37474F" data-color="Graphite"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #2196F3" data-color="Blue"></span>
+                            <span class="color-dot" style="background: #B0BEC5" data-color="Light Gray"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.5s">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Limited</div>
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Clean Slate Tee</h3>
+                        <p class="product-price">$89.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #fff; border: 1px solid #ddd" data-color="White"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #607D8B" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #2196F3" data-color="Blue"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.6s">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <div class="scan-line"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Utility Belt Bag</h3>
+                        <p class="product-price">$135.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #1976D2" data-color="Blue"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #607D8B" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #455A64" data-color="Charcoal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <div class="tech-line left"></div>
+                    <h2 class="section-title left">About <span class="blue-text">TECHWARE</span></h2>
+                    <p>TECHWARE exists at the intersection of technology and fashion. We believe clothing should perform — not just look good. Our design philosophy strips away the unnecessary, leaving only what matters: function, form, and flawless execution.</p>
+                    <p>Every garment undergoes rigorous testing: water resistance, breathability, mobility, and durability. Because in the real world, your clothes need to keep up with you.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Performance</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Compromises</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Possibilities</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll" style="--delay: 0.2s">
+                    <div class="about-img-placeholder" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="grid-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">TECH<span>WARE</span></h3>
+                    <p>Function-first fashion for the digital age. Engineered. Minimal. Essential.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Updates</h4>
+                    <p>Subscribe for product drops and tech updates.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="email@address.com">
+                        <button>→</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TECHWARE. All systems operational.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

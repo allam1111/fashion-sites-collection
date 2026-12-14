@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Royal Couture - Victorian-inspired luxury fashion house">
+    <title>ROYAL COUTURE | Victorian Luxury Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Curtain Reveal Overlay -->
+    <div class="curtain-overlay">
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+        <div class="curtain-logo">&#9813; ROYAL COUTURE &#9813;</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&#9813; ROYAL COUTURE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/5529540/5529540-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="ornate-frame">
+                <div class="ornate-corner ornate-tl"></div>
+                <div class="ornate-corner ornate-tr"></div>
+                <div class="ornate-corner ornate-bl"></div>
+                <div class="ornate-corner ornate-br"></div>
+                <p class="hero-subtitle">Est. 1887</p>
+                <h1 class="hero-title">ROYAL COUTURE</h1>
+                <p class="hero-tagline">Where Regality Meets Ready-to-Wear</p>
+                <a href="#collection" class="hero-btn">View the Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <span class="section-ornament">&#10022;</span>
+            <h2 class="section-title">The Royal Collection</h2>
+            <p class="section-subtitle">Garments fit for nobility</p>
+            <span class="section-ornament">&#10022;</span>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">New Arrival</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Victorian Velvet Gown</h3>
+                    <p class="product-price">$489.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#7851A9" data-color="Royal Purple" title="Royal Purple"></span>
+                        <span class="color-swatch" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                        <span class="color-swatch" style="background:#CFB53B" data-color="Gold" title="Gold"></span>
+                        <span class="color-swatch" style="background:#1B1B1B" data-color="Black" title="Black"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Exclusive</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Regency Frock Coat</h3>
+                    <p class="product-price">$625.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                        <span class="color-swatch" style="background:#1B1B1B" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#7851A9" data-color="Royal Purple" title="Royal Purple"></span>
+                        <span class="color-swatch" style="background:#3C3C3C" data-color="Charcoal" title="Charcoal"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Baroque Embroidered Blouse</h3>
+                    <p class="product-price">$310.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#FFFFF0" data-color="Ivory" title="Ivory"></span>
+                        <span class="color-swatch" style="background:#CFB53B" data-color="Gold" title="Gold"></span>
+                        <span class="color-swatch" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                        <span class="color-swatch" style="background:#C8A2C8" data-color="Lilac" title="Lilac"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Crown Jewel Corset</h3>
+                    <p class="product-price">$455.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#1B1B1B" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#7851A9" data-color="Royal Purple" title="Royal Purple"></span>
+                        <span class="color-swatch" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                        <span class="color-swatch" style="background:#CFB53B" data-color="Gold" title="Gold"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Duchess Silk Skirt</h3>
+                    <p class="product-price">$375.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#C8A2C8" data-color="Lilac" title="Lilac"></span>
+                        <span class="color-swatch" style="background:#7851A9" data-color="Royal Purple" title="Royal Purple"></span>
+                        <span class="color-swatch" style="background:#FFFFF0" data-color="Ivory" title="Ivory"></span>
+                        <span class="color-swatch" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-badge">Limited</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Palace Guard Trousers</h3>
+                    <p class="product-price">$340.00</p>
+                    <div class="product-colors">
+                        <span class="color-swatch active" style="background:#CFB53B" data-color="Gold" title="Gold"></span>
+                        <span class="color-swatch" style="background:#1B1B1B" data-color="Black" title="Black"></span>
+                        <span class="color-swatch" style="background:#800020" data-color="Burgundy" title="Burgundy"></span>
+                        <span class="color-swatch" style="background:#7851A9" data-color="Royal Purple" title="Royal Purple"></span>
+                    </div>
+                    <div class="product-sizes">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn active" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-ornate-border" data-animate>
+                <h2>Our Heritage</h2>
+                <p>Since 1887, Royal Couture has dressed the aristocracy of the modern world. Every stitch carries the weight of tradition, every garment a testament to the grandeur of Victorian craftsmanship reimagined for the contemporary noble.</p>
+                <p>Our atelier blends centuries-old tailoring techniques with modern silhouettes, creating pieces that command attention in any court — or cocktail party.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>&#9813; ROYAL COUTURE</h3>
+                <p>Where Regality Meets Ready-to-Wear</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#">New Arrivals</a>
+                <a href="#">Collections</a>
+                <a href="#">Lookbook</a>
+                <a href="#">Our Story</a>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Contact Us</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Connected</h4>
+                <p>Subscribe for royal dispatches</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Your email address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Royal Couture. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

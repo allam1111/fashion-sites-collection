@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POP THREADS — Bold Fashion, Bold You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- POW Effect Container -->
+    <div class="pow-container" id="powContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">POP<span>THREADS</span></a>
+            <ul class="nav-links">
+                <li><a href="#drops">New Drops</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4488190/4488190-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="halftone-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="comic-bubble pop-in">POW!</div>
+            <h1 class="hero-title pop-in">BOLD IS<br>BEAUTIFUL</h1>
+            <p class="hero-desc pop-in">Fashion that screams personality. Stand out. Be loud. Be you.</p>
+            <a href="#products" class="hero-btn pop-in">SHOP NOW!</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">HOT DROPS 🔥</h2>
+                <p class="section-sub">The freshest fits that'll make heads turn</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">NEW!</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Comic Boom Tee</h3>
+                        <p class="product-price">$59.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                            <button class="color-dot" style="background:#000000" data-color="Black" title="Black"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">HOT!</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wham! Bomber Jacket</h3>
+                        <p class="product-price">$129.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                            <button class="color-dot" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#000000" data-color="Black" title="Black"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Zap! Cargo Pants</h3>
+                        <p class="product-price">$89.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#000000" data-color="Black" title="Black"></button>
+                            <button class="color-dot" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pop Color Block Hoodie</h3>
+                        <p class="product-price">$95.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                            <button class="color-dot" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#FFFFFF; border: 2px solid #000" data-color="White" title="White"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">LIMITED!</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Kapow Graphic Dress</h3>
+                        <p class="product-price">$110.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#000000" data-color="Black" title="Black"></button>
+                            <button class="color-dot" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bang! Statement Sneakers</h3>
+                        <p class="product-price">$145.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFD700" data-color="Yellow" title="Yellow"></button>
+                            <button class="color-dot" style="background:#FF0000" data-color="Bold Red" title="Bold Red"></button>
+                            <button class="color-dot" style="background:#0000FF" data-color="Blue" title="Blue"></button>
+                            <button class="color-dot" style="background:#000000" data-color="Black" title="Black"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">ADD TO CART 💥</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>POP THREADS</h4>
+                    <p>Fashion that pops. Bold colors, bolder statements. Born from the spirit of pop art and street culture.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#">New Drops</a></li>
+                        <li><a href="#">Shop All</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pop Threads. All rights reserved. BOOM! 💥</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN EDGE — Streetwear Culture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">URBAN<span class="logo-accent">EDGE</span></a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4488161/4488161-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag">SS26 DROP</div>
+            <h1 class="hero-title slide-up">
+                <span>BREAK</span>
+                <span>THE</span>
+                <span class="hero-highlight">RULES</span>
+            </h1>
+            <p class="hero-desc slide-up">Streetwear that speaks louder than words. Limited drops, unlimited attitude.</p>
+            <a href="#shop" class="hero-btn slide-up">SHOP NOW →</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+        <div class="section-header">
+            <div class="section-tag">LATEST DROPS</div>
+            <h2 class="section-title slide-up">NEW ARRIVALS</h2>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                    <span class="product-tag">NEW DROP</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Oversized Graphic Hoodie</h3>
+                    <p class="product-price">$89.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                        <span class="color-dot" data-color="#39FF14" style="background:#39FF14;" title="Neon"></span>
+                        <span class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF; border:1px solid #333;" title="White"></span>
+                        <span class="color-dot" data-color="#FF4444" style="background:#FF4444;" title="Red"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Cargo Tech Pants</h3>
+                    <p class="product-price">$120.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#2a2a2a" style="background:#2a2a2a;" title="Dark Gray"></span>
+                        <span class="color-dot" data-color="#556B2F" style="background:#556B2F;" title="Olive"></span>
+                        <span class="color-dot" data-color="#8B7355" style="background:#8B7355;" title="Khaki"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                    <span class="product-tag">SOLD OUT</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Neon Windbreaker</h3>
+                    <p class="product-price">$145.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#39FF14" style="background:#39FF14;" title="Neon Green"></span>
+                        <span class="color-dot" data-color="#FF6600" style="background:#FF6600;" title="Orange"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                        <span class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF; border:1px solid #333;" title="White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Retro High-Top Sneakers</h3>
+                    <p class="product-price">$165.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#f5f5f5" style="background:#f5f5f5; border:1px solid #333;" title="White"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Black"></span>
+                        <span class="color-dot" data-color="#39FF14" style="background:#39FF14;" title="Neon"></span>
+                        <span class="color-dot" data-color="#FF0000" style="background:#FF0000;" title="Red"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                    <span class="product-tag">LIMITED</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Distressed Denim Jacket</h3>
+                    <p class="product-price">$135.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#3d3d3d" style="background:#3d3d3d;" title="Washed Black"></span>
+                        <span class="color-dot" data-color="#6B8CA6" style="background:#6B8CA6;" title="Blue"></span>
+                        <span class="color-dot" data-color="#d4c5a0" style="background:#d4c5a0;" title="Acid Wash"></span>
+                        <span class="color-dot" data-color="#1a1a1a" style="background:#1a1a1a;" title="Noir"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card slide-up">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <div class="glitch-overlay"></div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Mesh Panel Tee</h3>
+                    <p class="product-price">$55.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#222" style="background:#222;" title="Black"></span>
+                        <span class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF; border:1px solid #333;" title="White"></span>
+                        <span class="color-dot" data-color="#39FF14" style="background:#39FF14;" title="Neon"></span>
+                        <span class="color-dot" data-color="#808080" style="background:#808080;" title="Gray"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-container slide-up">
+            <div class="about-visual">
+                <div class="about-box" style="background: linear-gradient(135deg, #111, #333);"></div>
+                <div class="about-neon-text">EST.<br>2024</div>
+            </div>
+            <div class="about-text">
+                <div class="section-tag">WHO WE ARE</div>
+                <h2 class="section-title">BORN FROM<br>THE STREETS</h2>
+                <p>URBAN EDGE isn't just a brand — it's a movement. Born in underground skate parks and hip-hop culture, we design for those who refuse to blend in.</p>
+                <p>Every piece is a statement. Every drop is limited. If you know, you know.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">URBAN<span class="logo-accent">EDGE</span></h3>
+                <p>Streetwear culture, redefined. Limited drops for unlimited attitude.</p>
+            </div>
+            <div class="footer-col">
+                <h4>NAVIGATE</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CONTACT</h4>
+                <ul>
+                    <li>Brooklyn, NY 11201</li>
+                    <li>info@urbanedge.com</li>
+                    <li>+1 (718) 555-0199</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>SOCIAL</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">Twitter/X</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 URBAN EDGE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

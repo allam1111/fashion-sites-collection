@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TROPICANA — Resort & Tropical Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Palm Leaf Sway Decorations -->
+    <div class="palm-leaves">
+        <div class="palm-leaf palm-leaf-1">🌿</div>
+        <div class="palm-leaf palm-leaf-2">🌴</div>
+        <div class="palm-leaf palm-leaf-3">🍃</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Tropicana 🌺</a>
+            <ul class="nav-links">
+                <li><a href="#resort">Resort</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#paradise">Paradise</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4488226/4488226-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle tropical-rise">☀️ Sun-Kissed Style</p>
+            <h1 class="hero-title tropical-rise">Paradise<br>Awaits</h1>
+            <p class="hero-desc tropical-rise">Vibrant resort wear inspired by tropical sunsets and ocean breezes</p>
+            <a href="#products" class="hero-btn tropical-rise">Shop the Vibe 🌊</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">🌺 Resort Collection</p>
+                <h2 class="section-title">Island Essentials</h2>
+                <div class="wave-underline"></div>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">🌴 New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Sunset Wrap Dress</h3>
+                        <p class="product-price">$135.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                            <button class="color-dot" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                            <button class="color-dot" style="background:#FFF8DC" data-color="Coconut White" title="Coconut White"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">🔥 Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Palm Print Hawaiian Shirt</h3>
+                        <p class="product-price">$89.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                            <button class="color-dot" style="background:#FFF8DC" data-color="Coconut White" title="Coconut White"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ocean Breeze Linen Pants</h3>
+                        <p class="product-price">$115.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFF8DC" data-color="Coconut White" title="Coconut White"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                            <button class="color-dot" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Hibiscus Bikini Set</h3>
+                        <p class="product-price">$78.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                            <button class="color-dot" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#FFD700" data-color="Sunflower" title="Sunflower"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">⭐ Fav</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Coconut Crochet Top</h3>
+                        <p class="product-price">$65.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFF8DC" data-color="Coconut White" title="Coconut White"></button>
+                            <button class="color-dot" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                            <button class="color-dot" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tiki Printed Shorts</h3>
+                        <p class="product-price">$72.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#87CEEB" data-color="Sky Blue" title="Sky Blue"></button>
+                            <button class="color-dot" style="background:#FF6F61" data-color="Coral" title="Coral"></button>
+                            <button class="color-dot" style="background:#00A86B" data-color="Tropical Green" title="Tropical Green"></button>
+                            <button class="color-dot" style="background:#FFF8DC" data-color="Coconut White" title="Coconut White"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart 🌊</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Tropicana 🌺</h4>
+                    <p>Resort fashion that captures the spirit of paradise. Sun, sand, and style — all year round.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Resort Collection</a></li>
+                        <li><a href="#">Swim & Surf</a></li>
+                        <li><a href="#">Paradise Lookbook</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tropicana. All rights reserved. 🌴</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

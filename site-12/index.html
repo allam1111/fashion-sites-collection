@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NOIR ROMANTIQUE - Gothic Romantic Fashion Collection">
+    <title>NOIR ROMANTIQUE | Gothic Romantic Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dramatic Reveal Curtain -->
+    <div class="curtain-overlay" id="curtainOverlay">
+        <div class="curtain-left"></div>
+        <div class="curtain-right"></div>
+        <div class="curtain-text">NOIR ROMANTIQUE</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">NOIR ROMANTIQUE</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4057317/4057317-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text-stagger">
+                <p class="hero-subtitle" data-stagger="1">The Dark Romance</p>
+                <h1 class="hero-title" data-stagger="2">NOIR<br>ROMANTIQUE</h1>
+                <p class="hero-desc" data-stagger="3">Where darkness meets elegance</p>
+                <a href="#collection" class="hero-btn" data-stagger="4">View Collection</a>
+            </div>
+        </div>
+        <div class="hero-vignette"></div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <div class="ornament">❦</div>
+            <h2 class="section-title" data-reveal>The Collection</h2>
+            <p class="section-subtitle" data-reveal>Dark elegance, timeless romance</p>
+            <div class="ornament">❦</div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                    <span class="product-badge">Exclusive</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Velvet Corset Dress</h3>
+                    <p class="product-price">$298.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                        <span class="color-dot" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#1a1a2e" data-color="Midnight"></span>
+                        <span class="color-dot" style="background:#C0C0C0" data-color="Silver"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Lace Cathedral Blouse</h3>
+                    <p class="product-price">$215.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#F8F4F0; border:1px solid #ccc" data-color="Pearl"></span>
+                        <span class="color-dot" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                        <span class="color-dot" style="background:#1a1a2e" data-color="Midnight"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Midnight Satin Skirt</h3>
+                    <p class="product-price">$178.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#1a1a2e" data-color="Midnight"></span>
+                        <span class="color-dot" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                        <span class="color-dot" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#C0C0C0" data-color="Silver"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                    <span class="product-badge">Limited</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Silver Brocade Jacket</h3>
+                    <p class="product-price">$345.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#C0C0C0" data-color="Silver"></span>
+                        <span class="color-dot" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                        <span class="color-dot" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#1a1a2e" data-color="Midnight"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Rose Thorns Choker Top</h3>
+                    <p class="product-price">$156.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#4a2040" data-color="Plum"></span>
+                        <span class="color-dot" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#F8F4F0; border:1px solid #ccc" data-color="Pearl"></span>
+                        <span class="color-dot" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <div class="card-shadow-overlay"></div>
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gothic Lace Gown</h3>
+                    <p class="product-price">$425.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#2D1B3D" data-color="Deep Purple"></span>
+                        <span class="color-dot" style="background:#722F37" data-color="Wine"></span>
+                        <span class="color-dot" style="background:#C0C0C0" data-color="Silver"></span>
+                        <span class="color-dot" style="background:#1a1a2e" data-color="Midnight"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="story-container">
+            <div class="story-content" data-reveal>
+                <div class="ornament">❦</div>
+                <h2>A Dark Love Story</h2>
+                <p>NOIR ROMANTIQUE was born from the shadows of old-world cathedrals and the whisper of velvet against candlelight. We craft garments that embrace the beauty found in darkness—where every stitch tells a tale of passion, mystery, and timeless elegance.</p>
+                <p>Our pieces are designed for those who dare to be different, who find beauty in the unconventional, and who wear their darkness with grace.</p>
+                <div class="ornament">❦</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">NOIR ROMANTIQUE</h3>
+                    <p>Where darkness meets elegance. Gothic-inspired fashion for the bold and romantic.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>noir@romantique.com</p>
+                    <p>+1 (555) 666-7890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NOIR ROMANTIQUE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

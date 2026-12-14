@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KAWAII CLOSET - Cute fashion for every day! Explore our adorable pastel collection of kawaii-inspired clothing.">
+    <meta name="keywords" content="kawaii fashion, cute clothing, pastel outfits, harajuku style, adorable fashion">
+    <title>KAWAII CLOSET 🌸 Cute Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sparkle Canvas -->
+    <canvas id="sparkleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🌸 KAWAII CLOSET</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home 🏠</a></li>
+                <li><a href="#shop">Shop 🛍️</a></li>
+                <li><a href="#about">About 💕</a></li>
+                <li><a href="#contact">Contact ✉️</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <span class="cart-emoji">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/5529582/5529582-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-stars">✦ ✧ ✦</div>
+            <h1 class="hero-title">
+                <span class="bounce-letter" style="animation-delay:0s">K</span><span class="bounce-letter" style="animation-delay:0.05s">A</span><span class="bounce-letter" style="animation-delay:0.1s">W</span><span class="bounce-letter" style="animation-delay:0.15s">A</span><span class="bounce-letter" style="animation-delay:0.2s">I</span><span class="bounce-letter" style="animation-delay:0.25s">I</span>
+                <br>
+                <span class="bounce-letter" style="animation-delay:0.3s">C</span><span class="bounce-letter" style="animation-delay:0.35s">L</span><span class="bounce-letter" style="animation-delay:0.4s">O</span><span class="bounce-letter" style="animation-delay:0.45s">S</span><span class="bounce-letter" style="animation-delay:0.5s">E</span><span class="bounce-letter" style="animation-delay:0.55s">T</span>
+            </h1>
+            <p class="hero-subtitle">✨ Super cute fashion for every day! ✨</p>
+            <a href="#shop" class="hero-btn">
+                🌈 Shop Now!
+            </a>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="section-header">
+            <span class="section-emoji">🌸 🦋 🌸</span>
+            <h2 class="section-title">Our Cutest Picks!</h2>
+            <p class="section-subtitle">Every piece is made with love 💕</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-sticker">NEW 🌟</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🎀 Pastel Dream Hoodie</h3>
+                    <p class="product-price">$49.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#FFB6C1" style="background:#FFB6C1" title="Pink"></span>
+                        <span class="color-candy" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                        <span class="color-candy" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                        <span class="color-candy" data-color="#FFFACD" style="background:#FFFACD" title="Lemon"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-sticker">CUTE 🐱</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🌈 Rainbow Pleated Skirt</h3>
+                    <p class="product-price">$38.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                        <span class="color-candy" data-color="#FFB6C1" style="background:#FFB6C1" title="Pink"></span>
+                        <span class="color-candy" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                        <span class="color-candy" data-color="#FFD1DC" style="background:#FFD1DC" title="Blush"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-sticker">BEST 💖</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🧸 Bear Ears Cardigan</h3>
+                    <p class="product-price">$55.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                        <span class="color-candy" data-color="#FFB6C1" style="background:#FFB6C1" title="Pink"></span>
+                        <span class="color-candy" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                        <span class="color-candy" data-color="#FFF5F5" style="background:#FFF5F5; border:1px solid #eee;" title="White"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🌻 Daisy Overalls</h3>
+                    <p class="product-price">$62.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#FFFACD" style="background:#FFFACD" title="Lemon"></span>
+                        <span class="color-candy" data-color="#FFB6C1" style="background:#FFB6C1" title="Pink"></span>
+                        <span class="color-candy" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                        <span class="color-candy" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-sticker">SALE 🏷️</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🎀 Ribbon Blouse</h3>
+                    <p class="product-price">$35.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#FFD1DC" style="background:#FFD1DC" title="Blush"></span>
+                        <span class="color-candy" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                        <span class="color-candy" data-color="#FFF5F5" style="background:#FFF5F5; border:1px solid #eee;" title="White"></span>
+                        <span class="color-candy" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="rainbow-border"></div>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <span class="product-sticker">LTD ⭐</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">🌙 Starry Pajama Set</h3>
+                    <p class="product-price">$45.99</p>
+                    <div class="color-selector">
+                        <span class="color-candy active" data-color="#FFB6C1" style="background:#FFB6C1" title="Pink"></span>
+                        <span class="color-candy" data-color="#E6E6FA" style="background:#E6E6FA" title="Lavender"></span>
+                        <span class="color-candy" data-color="#B5EAD7" style="background:#B5EAD7" title="Mint"></span>
+                        <span class="color-candy" data-color="#FFFACD" style="background:#FFFACD" title="Lemon"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-bubble" data-size="XS">XS</button>
+                        <button class="size-bubble" data-size="S">S</button>
+                        <button class="size-bubble active" data-size="M">M</button>
+                        <button class="size-bubble" data-size="L">L</button>
+                        <button class="size-bubble" data-size="XL">XL</button>
+                        <button class="size-bubble" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>🌸 KAWAII CLOSET</h4>
+                <p>The cutest fashion destination! Every piece is designed to make you smile 💕</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links 🔗</h4>
+                <ul>
+                    <li><a href="#home">Home 🏠</a></li>
+                    <li><a href="#shop">Shop 🛍️</a></li>
+                    <li><a href="#about">About 💕</a></li>
+                    <li><a href="#">Returns 📦</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Say Hi! 👋</h4>
+                <p>hello@kawaiicloset.com</p>
+                <p>+1 (800) KAWAII</p>
+                <p>Tokyo & Los Angeles</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>✨ &copy; 2026 KAWAII CLOSET. Made with 💖 ✨</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

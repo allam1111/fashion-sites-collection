@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEON DISTRICT - Cyberpunk Futuristic Fashion">
+    <title>NEON DISTRICT | Cyberpunk Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Matrix Rain Canvas -->
+    <canvas id="matrixCanvas" class="matrix-canvas"></canvas>
+
+    <!-- Scan-line Overlay -->
+    <div class="scanline-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo glitch-text" data-text="NEON DISTRICT">NEON DISTRICT</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gear">Gear</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="cartBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434290/4434290-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle neon-flicker">// SYSTEM ONLINE</p>
+            <h1 class="hero-title glitch-text" data-text="NEON DISTRICT">NEON DISTRICT</h1>
+            <p class="hero-desc">Fashion from the future. Wear the revolution.</p>
+            <a href="#gear" class="hero-btn neon-border">ENTER DISTRICT →</a>
+        </div>
+    </section>
+
+    <!-- Gear Section -->
+    <section class="gear" id="gear">
+        <div class="section-header">
+            <p class="section-tag">&lt;/COLLECTION_2026&gt;</p>
+            <h2 class="section-title glitch-text" data-text="CYBER GEAR">CYBER GEAR</h2>
+            <p class="section-subtitle">Futuristic apparel for the next generation</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                    <span class="product-badge">NEW DROP</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Holographic Bomber</h3>
+                    <p class="product-price">$249.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:linear-gradient(135deg, #BF40BF, #00FFFF)" data-color="Neon Shift"></span>
+                        <span class="color-dot" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#FF69B4" data-color="Hot Pink"></span>
+                        <span class="color-dot" style="background:#E8E8E8" data-color="Chrome"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Plasma Cargo Pants</h3>
+                    <p class="product-price">$189.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#FF69B4" data-color="Hot Pink"></span>
+                        <span class="color-dot" style="background:#BF40BF" data-color="Neon Purple"></span>
+                        <span class="color-dot" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#E8E8E8" data-color="Chrome"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                    <span class="product-badge">TRENDING</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Circuit Board Tee</h3>
+                    <p class="product-price">$78.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#BF40BF" data-color="Neon Purple"></span>
+                        <span class="color-dot" style="background:#FF69B4" data-color="Hot Pink"></span>
+                        <span class="color-dot" style="background:#E8E8E8" data-color="Chrome"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Neon Visor Cap</h3>
+                    <p class="product-price">$55.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#1a1a2e" data-color="Void Black"></span>
+                        <span class="color-dot" style="background:#BF40BF" data-color="Neon Purple"></span>
+                        <span class="color-dot" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#FF69B4" data-color="Hot Pink"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                    <span class="product-badge">LIMITED</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">LED Accent Hoodie</h3>
+                    <p class="product-price">$195.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#BF40BF" data-color="Neon Purple"></span>
+                        <span class="color-dot" style="background:#FF69B4" data-color="Hot Pink"></span>
+                        <span class="color-dot" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#E8E8E8" data-color="Chrome"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn active" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-reveal>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <div class="neon-glow-border"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Chrome Utility Vest</h3>
+                    <p class="product-price">$165.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" style="background:#E8E8E8" data-color="Chrome"></span>
+                        <span class="color-dot" style="background:#00FFFF" data-color="Cyan"></span>
+                        <span class="color-dot" style="background:#BF40BF" data-color="Neon Purple"></span>
+                        <span class="color-dot" style="background:#FF69B4" data-color="Hot Pink"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content" data-reveal>
+                <p class="section-tag">&lt;/ABOUT_US&gt;</p>
+                <h2>THE FUTURE IS NOW</h2>
+                <p>NEON DISTRICT is where cutting-edge technology meets street fashion. Born in the digital underground, our pieces blend smart fabrics, reflective materials, and bold neon aesthetics to create wearable art for the cyberpunk generation.</p>
+                <p>Every garment is engineered with precision, using advanced materials that respond to light and movement. Welcome to the district.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo glitch-text" data-text="NEON DISTRICT">NEON DISTRICT</h3>
+                    <p>Cyberpunk fashion for the future. Born in the neon underground.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gear">Gear</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>signal@neondistrict.io</p>
+                    <p>+1 (555) NEO-2026</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEON DISTRICT. All systems operational.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
